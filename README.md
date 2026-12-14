@@ -4,9 +4,9 @@
 
 [下载最新版 / Download](../../releases/latest)
 
-实测可用：X-T2、X-T3、X-T4、X-T5、X-E5、X-M5、X-S20。其他机型可能也能用，遇到问题请在 App 里反馈。
+实测可用：X-T2、X-T3、X-T4、X-T5、X-E5、X-M5、X-S20、GFX100S。其他机型可能也能用，遇到问题请在 App 里反馈。
 
-Tested cameras: X-T2, X-T3, X-T4, X-T5, X-E5, X-M5 and X-S20. Other models may work too. If yours doesn't, send feedback from the app.
+Tested cameras: X-T2, X-T3, X-T4, X-T5, X-E5, X-M5, X-S20 and GFX100S. Other models may work too. If yours doesn't, send feedback from the app.
 
 这是个人作品，和富士胶片公司没有关系。
 
