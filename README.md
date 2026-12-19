@@ -4,9 +4,23 @@
 
 [下载最新版 / Download](../../releases/latest)
 
-实测可用：X-T2、X-T3、X-T4、X-T5、X-E5、X-M5、X-S20、GFX100S。其他机型可能也能用，遇到问题请在 App 里反馈。
+已有 23 款富士相机成功连接：
 
-Tested cameras: X-T2, X-T3, X-T4, X-T5, X-E5, X-M5, X-S20 and GFX100S. Other models may work too. If yours doesn't, send feedback from the app.
+- X-T1、X-T2、X-T3、X-T4、X-T5、X-T30、X-T30 II、X-T30 III、X-T50
+- X-H1、X-H2、X-H2S、X-Pro3、X100VI
+- X-E2、X-E4、X-E5、X-M5、X-S10、X-S20
+- GFX100S、GFX100S II、GFX100RF
+
+X-T1 和 X-T2 不支持监视器。没列出的机型也可能能用，遇到问题请在 App 里反馈。
+
+23 Fujifilm cameras have connected successfully:
+
+- X-T1, X-T2, X-T3, X-T4, X-T5, X-T30, X-T30 II, X-T30 III, X-T50
+- X-H1, X-H2, X-H2S, X-Pro3, X100VI
+- X-E2, X-E4, X-E5, X-M5, X-S10, X-S20
+- GFX100S, GFX100S II, GFX100RF
+
+The monitor doesn't work on the X-T1 and X-T2. Other models may work too. If yours doesn't, send feedback from the app.
 
 这是个人作品，和富士胶片公司没有关系。
 
